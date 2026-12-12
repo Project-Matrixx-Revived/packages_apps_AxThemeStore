@@ -13,7 +13,7 @@ import android.os.UserHandle
 import android.util.Log
 import androidx.core.graphics.drawable.toBitmap
 import com.android.axion.axthemestore.R
-import com.android.internal.util.lunaris.ThemeUtils
+import com.android.internal.util.matrixx.ThemeUtils
 import kotlin.math.roundToInt
 
 data class NavbarStyle(val packageName: String, val name: String, val preview: List<Bitmap>?)
