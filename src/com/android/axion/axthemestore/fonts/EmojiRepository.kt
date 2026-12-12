@@ -628,7 +628,7 @@ internal class EmojiRepository(context: Context) {
         private const val GMS_PACKAGE = "com.google.android.gms"
 
         /** Where FontManagerService keeps the installed font (UpdatableFontDir). */
-        private const val INSTALLED_EMOJI_DIR = "/data/fonts/files/emoji"
+        private const val INSTALLED_EMOJI_DIR = "/data/fonts/emoji"
 
         @Volatile private var cachedCatalog: List<Pair<EmojiCatalog.Entry, File?>>? = null
 
