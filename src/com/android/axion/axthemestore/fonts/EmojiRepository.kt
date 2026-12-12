@@ -277,7 +277,7 @@ internal class EmojiRepository(context: Context) {
     private val catalogFile = AtomicFile(File(this.context.filesDir, "emoji_catalog.json"))
 
     fun activeEmojiFile(): File? {
-        if (SystemFonts.getEmojiStyle() != SystemFonts.EMOJI_STYLE_CUSTOM) return null
+        if (fontManager?.customEmojiName.isNullOrEmpty()) return null
         return checkNotNull(fontManager)
             .fontConfig
             .fontFamilies
